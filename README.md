@@ -21,4 +21,4 @@ I'm a Management Information Systems student and developer passionate about tech
 - 👁️ Building **Computer Vision** & **Data Science** prototypes
 - 🌱 Currently diving deeper into end-to-end ML pipelines and AI-assisted workflows
 - 🌍 Languages: **Kyrgyz** (Native), **Russian**, **Turkish**, **English**
-- 📫 Reach me at: **[your.email@example.com](mailto:your.email@example.com)**
+
