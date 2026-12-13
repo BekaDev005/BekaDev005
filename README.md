@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **BekaDev005/BekaDev005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### Hi, I'm Beka 👋
+
+I'm a Management Information Systems student and developer passionate about technology, building practical web and mobile products, and exploring new ideas through code.
+
+- 💻 Focused on **Full-Stack Web** & **Mobile Development**
+- 👁️ Building **Computer Vision** & **Data Science** prototypes
+- 🌱 Currently diving deeper into end-to-end ML pipelines and AI-assisted workflows
+- 🌍 Languages: **Kyrgyz** (Native), **Russian**, **Turkish**, **English**
+- 📫 Reach me at: **[your.email@example.com](mailto:your.email@example.com)**
